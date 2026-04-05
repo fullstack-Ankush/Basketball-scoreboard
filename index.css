@@ -1,0 +1,73 @@
+body {
+    padding-top: 1px;
+    margin: 0;
+    background-color: #1B244A;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    }
+    
+.scoreboard{
+    width: 155px;
+    height: 120px;
+    background-color: #080001;
+    font-family: calculator;
+    color: #F94F6D;
+    font-size: 90px;
+    margin-top: 0px ;
+    border-radius: 7px;
+
+}
+.scoreboard p{
+    padding: 20px 0;
+    margin: 20px 0 10px 0;
+    text-align: center;
+}
+
+@font-face{
+    font-family: calculator;
+    src: url("CursedTimerUlil-Aznm.ttf")
+}
+.Point-system button{
+    background-color: transparent;
+    border: 2px solid white;
+    font-family: calculator;
+    color: white;
+    margin-top: 40px;
+    height: 45px;
+    margin-left: 10px;
+    padding: 0 18px;
+}
+
+/* .Point-system button p{
+    padding: 10px;
+} */
+#home{
+    margin: 0px;
+}
+#guest{
+    margin: 0px;
+}
+#home h3{
+    font-size: 40px;
+    margin-bottom:0px ;
+    color: white;
+}
+
+#guest h3{
+    color: white;
+    font-size: 40px;
+    margin-bottom:0px ;
+}
+
+#new-game{
+    width: 100px;
+    height: 50px;
+    margin-top: 200px;
+}
+
+
